@@ -1,0 +1,6 @@
+{
+  "name": "Tourist Safety System",
+  "description": "Smart India Hackathon centralized tourist safety platform connecting tourists, authorized government administrators, and emergency response teams.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
